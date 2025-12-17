@@ -8,8 +8,7 @@ jobs:
       - checkout
       - run:
           name: Force Failure
-          command: exit 1
-
+          command: echo "Hello from CircleCI"
 workflows:
   hello-workflow:
     jobs:
